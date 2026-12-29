@@ -7,6 +7,8 @@ from app.agent.agent import answer_question
 from app.services.conversation import(conversations,create_session,get_history,add_message)
 import logging 
 logger=logging.getLogger(__name__)
+from fastapi.responses import FileResponse
+from pathlib import Path
 
 app=FastAPI()
 app.add_middleware(
@@ -20,7 +22,8 @@ profile=load_professional_profile()
 
 @app.get("/")
 def home():
-    return{"message": "Personal AI Professional agent API is running"}
+    index_path = Path(__file__).resolve().parents[1] / "index.html"
+    return FileResponse(index_path)
 @app.post("/chat")
 def chat(request:ChatRequest):
     if request.session_id is None:
