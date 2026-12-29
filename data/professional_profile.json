@@ -1,0 +1,168 @@
+
+{
+  "full_name": "Jagtesh Singh",
+  "headline": "Computer Science Student | Aspiring Applied AI Engineer",
+  "summary": "Computer Science student at the University of California, Los Angeles, with a strong interest in Artificial Intelligence and Machine Learning. Interested in developing intelligent systems that automate real-world tasks and solve practical problems. Has hands-on experience developing Python-based applications using large language models, alongside academic experience in C++, object-oriented programming, data structures and algorithms, assembly language, networking, and Qt application development. Also brings leadership, mentoring, communication, and organizational experience through professional work as a Lead Assistant at Kumon.",
+  "email": null,
+  "phone": null,
+  "links": [],
+  "skills": [
+    "Python",
+    "C++",
+    "Object-Oriented Programming",
+    "Data Structures and Algorithms",
+    "Assembly Language",
+    "Qt",
+    "TCP Socket Programming",
+    "Multithreading",
+    "Pydantic",
+    "Groq API",
+    "JSON",
+    "Git",
+    "GitHub",
+    "Problem-Solving",
+    "Communication",
+    "Teamwork",
+    "Leadership",
+    "Mentoring",
+    "Time Management",
+    "Organization",
+    "Attention to Detail",
+    "Adaptability"
+  ],
+  "education": [
+    {
+      "institution": "University of California, Los Angeles",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "start_date": "2026",
+      "end_date": "2028",
+      "gpa": null
+    },
+    {
+      "institution": "Norco College",
+      "degree": "Undergraduate Coursework",
+      "field_of_study": "Computer Science",
+      "start_date": null,
+      "end_date": null,
+      "gpa": null
+    },
+    {
+      "institution": "Banasthali Public School",
+      "degree": "High School",
+      "field_of_study": null,
+      "start_date": null,
+      "end_date": "2023",
+      "gpa": null
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kumon",
+      "role": "Lead Assistant",
+      "location": null,
+      "start_date": "August 2024",
+      "end_date": "August 2026",
+      "responsibilities": [
+        "Supported students with mathematics and reading exercises.",
+        "Handled data entry and administrative tasks.",
+        "Coordinated with fellow assistants to support daily center operations.",
+        "Managed and coordinated colleague break schedules.",
+        "Trained and mentored new assistants in grading student worksheets, tutoring, and providing student support."
+      ],
+      "achievements": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personal AI Professional Agent",
+      "description": "Developing an AI-powered professional portfolio that allows recruiters and visitors to interact with an AI agent representing my professional background.",
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "Groq API",
+        "FastAPI",
+        "JSON",
+        "HTML",
+        "JavaScript"
+      ],
+      "highlights": [
+        "Designed a structured professional knowledge base using Pydantic models and JSON.",
+        "Integrated a large language model through the Groq API to generate responses grounded in professional profile information.",
+        "Developed a FastAPI backend to handle conversational requests.",
+        "Implemented conversation sessions and message history to support multi-turn conversations.",
+        "Connected an HTML and JavaScript chat interface to the backend."
+      ],
+      "url": null
+    },
+    {
+      "name": "AI Resume Parser",
+      "description": "Developed an AI-powered resume screening application that evaluates candidate resumes against job descriptions submitted by HR through a web interface.",
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "Groq API"
+      ],
+      "highlights": [
+        "Implemented document ingestion supporting TXT, DOC, and PDF resume formats.",
+        "Integrated an LLM to extract structured information from resumes and job descriptions.",
+        "Developed a candidate evaluation system that assesses skills, education, and professional experience against job requirements.",
+        "Implemented a scoring mechanism to calculate candidate suitability.",
+        "Generated concise AI-powered explanations of candidate fit.",
+        "Built a website interface for HR users to submit job descriptions and evaluate candidates."
+      ],
+      "url": null
+    },
+    {
+      "name": "Chat Client/Server Application",
+      "description": "Developed a multi-client chat application using C++ and Qt, enabling real-time communication through a TCP-based client-server architecture.",
+      "technologies": [
+        "C++",
+        "Qt",
+        "TCP Sockets",
+        "Multithreading"
+      ],
+      "highlights": [
+        "Implemented TCP socket communication between clients and a central server.",
+        "Supported multiple simultaneous client connections.",
+        "Used multithreading to handle client connections and communication concurrently.",
+        "Enabled real-time message transmission and reception."
+      ],
+      "url": null
+    },
+    {
+      "name": "Rental Car Management System",
+      "description": "Developed a basic C++ vehicle rental system as part of an introductory programming course.",
+      "technologies": [
+        "C++"
+      ],
+      "highlights": [
+        "Implemented functionality allowing users to rent and return vehicles.",
+        "Displayed vehicle information including make, model, availability, and rental price."
+      ],
+      "url": null
+    },
+    {
+      "name": "Assembly Language Random Number Generator",
+      "description": "Developed a random number generation algorithm in assembly language and integrated it with C++ to display the generated number.",
+      "technologies": [
+        "Assembly Language",
+        "C++",
+        "Raspberry Pi"
+      ],
+      "highlights": [
+        "Implemented the random number generation algorithm using assembly language.",
+        "Integrated the assembly implementation with C++ for displaying the generated result."
+      ],
+      "url": null
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Third Prize - Zonal Declamation Competition",
+      "description": "Earned third prize for delivering a speech on 'Superstitions Are Baseless and Should Be Given Up.'",
+      "category": "Public Speaking"
+    }
+  ]
+}
+
